@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Komal Kadam — Azure, Terraform, and DevOps</title>
+  <desc id="description">A blue and violet technology banner highlighting Azure cloud, Terraform, CI/CD, and DevSecOps.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08152f"/>
+      <stop offset="0.55" stop-color="#123a70"/>
+      <stop offset="1" stop-color="#5530a5"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#dbeafe" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .eyebrow { font: 700 16px Arial, sans-serif; letter-spacing: 4px; fill: #bae6fd; }
+      .name { font: 700 54px Arial, sans-serif; fill: #ffffff; }
+      .tagline { font: 400 22px Arial, sans-serif; fill: #dbeafe; }
+      .chip { font: 700 13px Arial, sans-serif; letter-spacing: 1.5px; fill: #f8fafc; }
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <circle cx="1050" cy="55" r="190" fill="#38bdf8" opacity="0.09"/>
+  <circle cx="1120" cy="260" r="210" fill="#a78bfa" opacity="0.12"/>
+  <path d="M0 267C210 215 354 308 570 258s393-94 630-16v78H0z" fill="#071127" opacity="0.38"/>
+  <path d="M0 267C210 215 354 308 570 258s393-94 630-16" fill="none" stroke="url(#glow)" stroke-opacity="0.55" stroke-width="2"/>
+
+  <g transform="translate(82 73)">
+    <text class="eyebrow" x="0" y="0">CLOUD INFRASTRUCTURE · AUTOMATION · SECURITY</text>
+    <text class="name" x="0" y="77">Komal Kadam</text>
+    <text class="tagline" x="2" y="119">Azure DevOps Engineer | Terraform | CI/CD</text>
+
+    <g transform="translate(2 151)">
+      <rect width="116" height="34" rx="17" fill="#0078d4"/>
+      <text class="chip" x="58" y="22" text-anchor="middle">AZURE</text>
+      <rect x="128" width="142" height="34" rx="17" fill="#7047b5"/>
+      <text class="chip" x="199" y="22" text-anchor="middle">TERRAFORM</text>
+      <rect x="282" width="112" height="34" rx="17" fill="#0f766e"/>
+      <text class="chip" x="338" y="22" text-anchor="middle">DEVSECOPS</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#bfdbfe" stroke-opacity="0.44" stroke-width="2">
+    <path d="M900 87h70v48h56"/>
+    <path d="M945 190h61v-43h82"/>
+    <path d="M1010 235h95"/>
+    <circle cx="900" cy="87" r="5" fill="#38bdf8"/>
+    <circle cx="1026" cy="135" r="5" fill="#a78bfa"/>
+    <circle cx="1088" cy="147" r="5" fill="#38bdf8"/>
+    <circle cx="1105" cy="235" r="5" fill="#a78bfa"/>
+  </g>
+</svg>
